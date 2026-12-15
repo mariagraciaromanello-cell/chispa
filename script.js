@@ -25,6 +25,7 @@ const URL_MI_PEQUENO_JARDIN = "https://mariagraciaromanello-cell.github.io/mipeq
 const URL_DONDE_LO_GUARDE = "https://mariagraciaromanello-cell.github.io/dondeloguarde/";
 const URL_MATRIZ_AMBIENTAL = "https://mariagraciaromanello-cell.github.io/MatrizAmbiental/";
 const URL_QUE_COCINO = "https://tengo-poco-cocino.base44.app";
+const URL_BROMATOLOGIA = "https://mariagraciaromanello-cell.github.io/bpm_pyme/";
 /* ---------------------------------------------------------
    2. DATOS DE LAS MINIAPPS
    ---------------------------------------------------------
@@ -99,6 +100,15 @@ const miniapps = [
   boton: "Abrir ¿Qué Cocino?",
   url: URL_QUE_COCINO,
   accent: "var(--color-spark-1)"
+},
+   {
+  icono: "🥗",
+  nombre: "Bromatología",
+  tagline: "Buenas prácticas para alimentos",
+  descripcion: "Generá un borrador de Manual de Buenas Prácticas de Manipulación de Alimentos para tu emprendimiento, basado en el Código Alimentario Argentino.",
+  boton: "Crear mi manual",
+  url: URL_BROMATOLOGIA,
+  accent: "var(--color-teal)"
 }
 ];
 
